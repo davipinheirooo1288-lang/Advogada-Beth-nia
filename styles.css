@@ -69,6 +69,20 @@ img {
 .template-6 { background-image: url("assets/templates/template-6.png"); }
 .template-7 { background-image: url("assets/templates/template-7.png"); }
 
+.template-2,
+.template-6 {
+  background-position: top center;
+  background-size: 100% auto;
+}
+
+.template-2 {
+  aspect-ratio: 1672 / 825;
+}
+
+.template-6 {
+  aspect-ratio: 1672 / 792;
+}
+
 .hotspot {
   position: absolute;
   left: calc(var(--x) * 1%);
