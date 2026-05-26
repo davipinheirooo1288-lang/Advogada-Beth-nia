@@ -1,0 +1,16 @@
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Dependencies and build outputs
+node_modules/
+dist/
+build/
+
+# Local deployment metadata
+.vercel/
+
+# Temporary previews
+preview-*.png
+*.log
