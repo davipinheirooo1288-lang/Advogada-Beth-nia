@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "5511981621985";
+const WHATSAPP_URL = "https://wa.me/5511981621985?text=Olá,%20Dra.%20Bethânia.%20Vi%20seu%20site%20e%20gostaria%20de%20orientação%20jurídica.";
 
 const menuToggle = document.querySelector("[data-menu-toggle]");
 const nav = document.querySelector("[data-nav]");
@@ -17,17 +17,14 @@ if (menuToggle && nav) {
   });
 }
 
-function buildWhatsappUrl(context) {
-  const service = context || "Atendimento jurídico";
-  const text = `Olá, Bethânia. Vim pelo site e preciso de orientação sobre: ${service}. Pode me ajudar?`;
-  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
-}
-
 document.querySelectorAll("[data-whatsapp]").forEach((element) => {
+  if (element.tagName === "A") {
+    element.setAttribute("href", WHATSAPP_URL);
+  }
+
   element.addEventListener("click", (event) => {
     event.preventDefault();
-    const context = element.getAttribute("data-whatsapp");
-    window.open(buildWhatsappUrl(context), "_blank", "noopener");
+    window.open(WHATSAPP_URL, "_blank", "noopener");
   });
 });
 
